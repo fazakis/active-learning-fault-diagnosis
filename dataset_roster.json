@@ -1,0 +1,19 @@
+{
+  "datasets": [
+    "PMSM",
+    "AI4I",
+    "APS",
+    "CWRU",
+    "HYDRAULIC",
+    "PADERBORN",
+    "BRITO",
+    "MCC5",
+    "UORED",
+    "KAIST",
+    "HUST",
+    "MIMII",
+    "PMSM_STATOR",
+    "DIESEL60dB",
+    "SEU"
+  ]
+}

@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\caption{Prepared data and the unit held out in the main comparison. Every split uses five acquisition seeds.}\label{tab:data}
+\centering\small
+\begin{tabular}{lrrrrp{7.0cm}}
+\toprule
+Corpus & Rows & Inputs & Classes & Splits & Held-out unit and scope\\
+\midrule
+PMSM~\cite{bacha2025dataset} & {counts} & Purged blocks within condition recordings; no independent-run claim.\\
+AI4I~\cite{data_ai4i} & {counts} & Stratified rows from a synthetic maintenance corpus.\\
+APS~\cite{data_aps} & {counts} & Five training-pool draws; one shared 16,000-row official test set.\\
+CWRU~\cite{data_cwru,smith} & {counts} & Whole recordings; physical bearing identity across loads is not established.\\
+Hydraulic~\cite{data_hydraulic} & {counts} & Whole component configurations on one rig; pump-leakage target.\\
+Paderborn~\cite{data_paderborn,lessmeier} & {counts} & Physical bearings, with all their operating conditions kept together.\\
+Brito~\cite{data_brito} & {counts} & Twenty complete tests; adjacent files within each test stay together.\\
+MCC5~\cite{data_mcc5} & {counts} & Complete gearbox recordings; severities grouped into broad fault types.\\
+UORED~\cite{data_uored} & {counts} & Physical bearings; all three degradation stages remain together.\\
+KAIST~\cite{data_kaist} & {counts} & Leave one load out; no certified unseen-specimen claim.\\
+HUST~\cite{data_hust} & {counts} & Fault/type groups across loads; proxies, not verified specimen IDs.\\
+MIMII~\cite{data_mimii} & {counts} & Leave one pump ID out; fixed 6 dB sound variant.\\
+Stator~\cite{data_stator} & {counts} & Leave one motor capacity out; vibration representation.\\
+Diesel~\cite{data_diesel} & {counts} & Parameter groups from one simulated engine; fixed 60 dB variant.\\
+SEU~\cite{shao} & {counts} & Leave one operating condition out; complete source files.\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Rows are prepared examples or windows, not counts of independent machines. APS rows denote training data only. ``Stator'' and ``Diesel'' abbreviate PMSM\_STATOR and DIESEL60dB in the data release. Conditions, noise variants and seeds are not additional corpora.
+\end{table*}

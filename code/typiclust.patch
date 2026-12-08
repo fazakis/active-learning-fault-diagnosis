@@ -1,0 +1,36 @@
+--- upstream.py
++++ patched.py
+@@ -1,4 +1,4 @@
+-class TypiClust(SingleAnnotatorPoolQueryStrategy):
++class TypiClustNoReplacement(SingleAnnotatorPoolQueryStrategy):
+     """Typical Clustering (TypiClust)
+ 
+     This class implements the Typical Clustering (TypiClust) query strategy
+@@ -156,8 +156,11 @@
+ 
+         utilities = np.full(shape=(batch_size, X.shape[0]), fill_value=np.nan)
+         query_indices = []
++        self.exhaustion_steps_ = 0
+         for i in range(batch_size):
++            cluster_id = None
+             if cluster_sizes.max() == 0:
++                self.exhaustion_steps_ += 1
+                 typicality = np.ones(len(X))
+             else:
+                 cluster_id = rand_argmax(
+@@ -169,12 +172,13 @@
+             utilities[i, mapping] = typicality[mapping]
+             utilities[i, query_indices] = np.nan
+             idx = rand_argmax(
+-                typicality[mapping], random_state=self.random_state_
++                utilities[i, mapping], random_state=self.random_state_
+             )
+             idx = mapping[idx[0]]
+ 
+             query_indices = np.append(query_indices, [idx]).astype(int)
+-            cluster_sizes[cluster_id] = 0
++            if cluster_id is not None:
++                cluster_sizes[cluster_id] = 0
+ 
+         if return_utilities:
+             return query_indices, utilities

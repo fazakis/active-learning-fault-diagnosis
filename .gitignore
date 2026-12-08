@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv*/
+generated/
+replay/
+sources/
+data/
+code/typi_clust_fixed.py

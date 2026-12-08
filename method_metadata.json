@@ -1,0 +1,644 @@
+{
+  "random": {
+    "label": "Random",
+    "selection_rule": "Choose uniformly at random from the capped candidate set, without repeats.",
+    "limitations": "No class-balanced start and no forced fault discovery.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "entropy": {
+    "label": "Entropy",
+    "selection_rule": "Choose examples with the highest predictive entropy.",
+    "limitations": "Top-score batches; binary rankings are equivalent to Margin.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "margin": {
+    "label": "Margin",
+    "selection_rule": "Choose examples with the smallest gap between their two largest class probabilities.",
+    "limitations": "Top-score batches; binary rankings are equivalent to Entropy.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "qbc_js": {
+    "label": "QBC / JS",
+    "selection_rule": "Choose where bootstrap committee probabilities disagree, using the Jensen\u2013Shannon entropy gap.",
+    "limitations": "Seven bootstrap members, not a posterior neural-network model; no separate duplicate BALD entry.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "cost_disagreement": {
+    "label": "Cost-D top-score",
+    "selection_rule": "Choose committee disagreement that matters to the fixed diagnostic-cost decision.",
+    "limitations": "Established Bayes-risk disagreement, not a new method; APS costs 10/500 and equal costs elsewhere.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "coreset": {
+    "label": "CoreSet",
+    "selection_rule": "Repeatedly choose the example farthest from the labelled set in scaled input space.",
+    "limitations": "Scaled measured/calculated inputs, not learned deep features.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "bemps_mse": {
+    "label": "CoreMSE \u2248",
+    "selection_rule": "Approximate BEMPS expected squared-score improvement using finite-committee reweighting.",
+    "limitations": "Seven members, 128 reference examples and no hypothetical retraining; not an exact BEMPS reproduction.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "bemps_log": {
+    "label": "CoreLog \u2248",
+    "selection_rule": "Approximate BEMPS expected log-score improvement using finite-committee reweighting.",
+    "limitations": "Seven members, 128 reference examples and no hypothetical retraining; not an exact BEMPS reproduction.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "typiclust": {
+    "label": "TypiClust",
+    "selection_rule": "Chooses typical examples from clusters with few labels.",
+    "limitations": "Standardized sensor features replace learned image embeddings; k5 and KMeans n_init1,max_iter100.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://arxiv.org/abs/2202.02794",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "probcover": {
+    "label": "ProbCover",
+    "selection_rule": "Chooses examples covering the most currently uncovered neighbors.",
+    "limitations": "Radius chosen by official purity rule on declared distance-quantile grid; tabular feature application.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://arxiv.org/abs/2205.11320",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "maxherding": {
+    "label": "MaxHerding",
+    "selection_rule": "Greedily increases similarity coverage of the candidate pool.",
+    "limitations": "Library normalized-feature RBF defaults; shared 1,024-candidate cap.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://arxiv.org/abs/2407.12212",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "discriminative_al": {
+    "label": "DAL \u00b7 top-batch",
+    "selection_rule": "Uses an auxiliary labelled-versus-unlabelled classifier to find underrepresented examples.",
+    "limitations": "Library greedy_selection=True top-batch variant; auxiliaryLR C1maxiter600, not re-fit after each point inside batch.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://arxiv.org/abs/1907.06347",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "dwus": {
+    "label": "Density-weighted uncertainty",
+    "selection_rule": "Multiplies predictive entropy by average Gaussian similarity to observed pool features.",
+    "limitations": "Specified generic density-weighted entropy; beta1,gamma1/d, not a separately tuned GMM-based implementation.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://minds.wisconsin.edu/handle/1793/60660",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "contrastive_al": {
+    "label": "CAL",
+    "selection_rule": "Chooses predictions that disagree with nearby already-labelled examples.",
+    "limitations": "Committee probabilities and standardized sensor distances replace original text-model representations; nearest10labelled neighbors.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://aclanthology.org/2021.emnlp-main.51/",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "falcun": {
+    "label": "FALCUN",
+    "selection_rule": "Samples points using margin uncertainty and distance in prediction space.",
+    "limitations": "Official gamma10; seven-bootstrap mean probabilities; official uniform fallback for constant predictions counted.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://scikit-activeml.github.io/latest/generated/api/skactiveml.pool.Falcun.html",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "mcpal": {
+    "label": "McPAL \u00b7 kernel adapter",
+    "selection_rule": "Uses local labelled support and class probabilities to estimate the benefit of another label.",
+    "limitations": "Official generic-classifier RBF kernel-frequency adaptation with gamma mean,prior1,m_max1.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://scikit-activeml.github.io/latest/generated/api/skactiveml.pool.ProbabilisticAL.html",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "badge": {
+    "label": "BADGE \u00b7 LR gradients",
+    "selection_rule": "Uses diverse pseudo-label gradients from a fitted logistic model.",
+    "limitations": "First fitted bootstrapLR member inclintercept supplies actual gradients; downstreamtarget is seven-member mean. RF unsupported, not assigned surrogate gradients.",
+    "supported_classifiers": [
+      "LR"
+    ],
+    "source": [
+      "https://arxiv.org/abs/1906.03671",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "batchbald": {
+    "label": "BatchBALD \u00b7 bootstrap MC",
+    "selection_rule": "Greedily selects variables adding information after the rest of the batch.",
+    "limitations": "128jointlabel scenarios,seven bootstrap draws instead ofBayesianNN posterior; log(7) information ceiling; nearzero gains recorded.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://arxiv.org/abs/1906.08158",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "alce": {
+    "label": "ALCE \u00b7 auxiliary SVR",
+    "selection_rule": "Embeds known diagnostic costs and queries with an auxiliary regression model.",
+    "limitations": "APS-only10FP500FN; independentSVR query models with officialembeddingdefaults; same RF/LRtargetpredictor.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://www.csie.ntu.edu.tw/~htlin/paper/doc/icdm16alce.pdf",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "APS"
+    ]
+  },
+  "uherding": {
+    "label": "UHerding \u00b7 T=1 tabular",
+    "selection_rule": "Covers uncertain examples using the authors greedy maximum-coverage rule.",
+    "limitations": "Author marginrule,unitnormtabular features,adaptive minimum nonzero labelleddistance RBF radius; fixedtemperature1 without additional calibration; not original neural-network setup.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [
+      "https://github.com/BorealisAI/uherding",
+      "https://scikit-activeml.github.io/latest/generated/strategy_overview.html"
+    ],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "margin_coreset": {
+    "label": "Margin\u2013CoreSet",
+    "selection_rule": "[R(U) + R(D)] / 2",
+    "limitations": "Fixed equal-weight rank sum on all 1,024 eligible candidates; finite seven-member gain approximation and128 fixed references. No gating, tuning or within-batch fitting; empirical combination, not a novelty claim.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "gain_herding": {
+    "label": "Gain\u2013Herding",
+    "selection_rule": "[R(G) + R(H)] / 2",
+    "limitations": "Fixed equal-weight rank sum on all 1,024 eligible candidates; finite seven-member gain approximation and128 fixed references. No gating, tuning or within-batch fitting; empirical combination, not a novelty claim.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  },
+  "gain_coreset": {
+    "label": "Gain\u2013CoreSet",
+    "selection_rule": "[R(G) + R(D)] / 2",
+    "limitations": "Fixed equal-weight rank sum on all 1,024 eligible candidates; finite seven-member gain approximation and128 fixed references. No gating, tuning or within-batch fitting; empirical combination, not a novelty claim.",
+    "supported_classifiers": [
+      "RF",
+      "LR"
+    ],
+    "source": [],
+    "supported_datasets": [
+      "PMSM",
+      "AI4I",
+      "APS",
+      "CWRU",
+      "HYDRAULIC",
+      "PADERBORN",
+      "BRITO",
+      "MCC5",
+      "UORED",
+      "KAIST",
+      "HUST",
+      "MIMII",
+      "PMSM_STATOR",
+      "DIESEL60dB",
+      "SEU"
+    ]
+  }
+}

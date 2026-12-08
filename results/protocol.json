@@ -1,0 +1,149 @@
+{
+  "splits": [
+    14109,
+    16221,
+    17333,
+    18447,
+    19559
+  ],
+  "al_seeds": [
+    1109,
+    1211,
+    1307,
+    1409,
+    1511
+  ],
+  "pool_cap": 4000,
+  "methods": [
+    "random",
+    "entropy",
+    "margin",
+    "qbc_js",
+    "cost_disagreement",
+    "coreset",
+    "bemps_mse",
+    "bemps_log",
+    "typiclust",
+    "probcover",
+    "maxherding",
+    "discriminative_al",
+    "dwus",
+    "contrastive_al",
+    "falcun",
+    "mcpal",
+    "badge",
+    "batchbald",
+    "alce",
+    "uherding",
+    "margin_coreset",
+    "gain_herding",
+    "gain_coreset"
+  ],
+  "families": [
+    "RF",
+    "LR"
+  ],
+  "representative_methods": [
+    "random",
+    "entropy",
+    "cost_disagreement",
+    "typiclust",
+    "falcun",
+    "discriminative_al",
+    "margin_coreset",
+    "gain_herding",
+    "gain_coreset",
+    "margin",
+    "coreset",
+    "bemps_mse",
+    "uherding",
+    "gain_component"
+  ],
+  "committee_members": 7,
+  "candidate_cap": 1024,
+  "reference_cap": 128,
+  "RF": {
+    "n_estimators": 64,
+    "max_depth": 12,
+    "min_samples_leaf": 2,
+    "class_weight": null,
+    "n_jobs": 1
+  },
+  "LR": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "class_weight": null
+  },
+  "initial_min": 20,
+  "initial_fraction": 0.01,
+  "final_fraction": 0.2,
+  "acquisition_batch_fraction": 0.02,
+  "trajectory_timeout_seconds": 14400,
+  "rare": {
+    "datasets": [
+      "APS",
+      "AI4I"
+    ],
+    "family": "RF",
+    "prevalences": [
+      0.005,
+      0.02
+    ],
+    "pool_size": 2000,
+    "initial_sizes": [
+      5,
+      20
+    ],
+    "methods": [
+      "random",
+      "entropy",
+      "cost_disagreement",
+      "typiclust",
+      "falcun",
+      "discriminative_al",
+      "margin_coreset",
+      "gain_herding",
+      "gain_coreset",
+      "margin",
+      "coreset",
+      "bemps_mse",
+      "uherding",
+      "gain_component"
+    ],
+    "construction": "From each eligible training partition, form a 2,000-row pool with exactly 10 or 40 faults and 1,990 or 1,960 nonfaults. Labels are used only for this prespecified prevalence intervention. APS uses its fixed official test; AI4I uses its held-out fold. The random initial labels do not force class coverage.",
+    "discovery": "1-based count in ordered paid annotation stream, including initialization; no fault by400 is right-censored. Batch-end discovery count also retained; within-batch order is selected order, no retraining inside batch. Initial class absence uses constant classifiers.",
+    "acquisition_batch": 40,
+    "final_annotations": 400
+  },
+  "robustness": {
+    "datasets": [
+      "PMSM",
+      "APS"
+    ],
+    "family": "RF",
+    "methods": [
+      "random",
+      "entropy",
+      "cost_disagreement",
+      "typiclust",
+      "falcun",
+      "discriminative_al",
+      "margin_coreset",
+      "gain_herding",
+      "gain_coreset",
+      "margin",
+      "coreset",
+      "bemps_mse",
+      "uherding",
+      "gain_component"
+    ],
+    "scenarios": [
+      "label_error",
+      "sensor_dropout"
+    ],
+    "label_error": "Independent seed per split/AL seed, flip exactly10% of all pool annotations to uniformly selected incorrect class before any query; only observed training annotations used. Clean evaluation labels.",
+    "sensor_dropout": "Independently mask exactly20% of feature cells in train/query/reference/validation to NaN, no label/ID change. RNG seed per split/AL seed independent of acquisition. Impute from currently labelled masked rows. No combined perturbations.",
+    "clean": "Reuse newly executed main RF trajectories explicitly, not prior results."
+  }
+}

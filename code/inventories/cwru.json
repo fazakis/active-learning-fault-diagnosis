@@ -1,0 +1,563 @@
+[
+  {
+    "file": "97.mat",
+    "url": "https://engineering.case.edu/sites/default/files/97.mat",
+    "class": 0,
+    "load": 0,
+    "bytes": 3903344,
+    "sha256": "16bf48babcf1c7ac224bc1a81cd9eafdb27e42d5cf559761907e067e8eeadf3c",
+    "windows": 59,
+    "channel": "X097_DE_time"
+  },
+  {
+    "file": "98.mat",
+    "url": "https://engineering.case.edu/sites/default/files/98.mat",
+    "class": 0,
+    "load": 1,
+    "bytes": 7742720,
+    "sha256": "37e6612c05e65c415dcfa2ab27a3fda648a5863160fa898b884a14743044e045",
+    "windows": 118,
+    "channel": "X098_DE_time"
+  },
+  {
+    "file": "99.mat",
+    "url": "https://engineering.case.edu/sites/default/files/99.mat",
+    "class": 0,
+    "load": 2,
+    "bytes": 15503928,
+    "sha256": "4b97e6b5361f45efb6951dc3b1aebcdb3b89cb69d0f96d6f5c297dd9f45eee75",
+    "windows": 118,
+    "channel": "X099_DE_time"
+  },
+  {
+    "file": "100.mat",
+    "url": "https://engineering.case.edu/sites/default/files/100.mat",
+    "class": 0,
+    "load": 3,
+    "bytes": 7770624,
+    "sha256": "88a5990cb541320e91505a1d72139e1993500ffe6e292a451011667f4138ca78",
+    "windows": 118,
+    "channel": "X100_DE_time"
+  },
+  {
+    "file": "105.mat",
+    "url": "https://engineering.case.edu/sites/default/files/105.mat",
+    "class": 1,
+    "load": 0,
+    "bytes": 2910768,
+    "sha256": "f80b0ea04fd06b372a0eaec7c056543ea37e4bb4727a5b173d2a5bacd2aa9cab",
+    "windows": 118,
+    "channel": "X105_DE_time"
+  },
+  {
+    "file": "106.mat",
+    "url": "https://engineering.case.edu/sites/default/files/106.mat",
+    "class": 1,
+    "load": 1,
+    "bytes": 2928192,
+    "sha256": "e5cec7cdd138e6cd1deb9ed8634e5aaa9bc1bd7094ddc075bff606580eb6e883",
+    "windows": 119,
+    "channel": "X106_DE_time"
+  },
+  {
+    "file": "107.mat",
+    "url": "https://engineering.case.edu/sites/default/files/107.mat",
+    "class": 1,
+    "load": 2,
+    "bytes": 2931672,
+    "sha256": "111ba8996a115684661a13c913bd74d8029a59294492f88aec7b03e175fdd388",
+    "windows": 119,
+    "channel": "X107_DE_time"
+  },
+  {
+    "file": "108.mat",
+    "url": "https://engineering.case.edu/sites/default/files/108.mat",
+    "class": 1,
+    "load": 3,
+    "bytes": 2950416,
+    "sha256": "d415f0e65128bfa0b118c2051c988fb0dc6ce3e4c8aa45fdc5ad1d0967462e7d",
+    "windows": 120,
+    "channel": "X108_DE_time"
+  },
+  {
+    "file": "118.mat",
+    "url": "https://engineering.case.edu/sites/default/files/118.mat",
+    "class": 2,
+    "load": 0,
+    "bytes": 2942112,
+    "sha256": "b00628f8dd8d1d930af77fa465d1e5cdb385fe259489053f91f3680bda7f640e",
+    "windows": 119,
+    "channel": "X118_DE_time"
+  },
+  {
+    "file": "119.mat",
+    "url": "https://engineering.case.edu/sites/default/files/119.mat",
+    "class": 2,
+    "load": 1,
+    "bytes": 2914248,
+    "sha256": "bc72d9df7668219e004a0f711232b23ec0aed393eb9bd8f9f5483426f6b51330",
+    "windows": 118,
+    "channel": "X119_DE_time"
+  },
+  {
+    "file": "120.mat",
+    "url": "https://engineering.case.edu/sites/default/files/120.mat",
+    "class": 2,
+    "load": 2,
+    "bytes": 2917752,
+    "sha256": "e0b7a584c49af52335ff0904a97d4afcf02d045625c582de63a7c85ce10b489c",
+    "windows": 118,
+    "channel": "X120_DE_time"
+  },
+  {
+    "file": "121.mat",
+    "url": "https://engineering.case.edu/sites/default/files/121.mat",
+    "class": 2,
+    "load": 3,
+    "bytes": 2917752,
+    "sha256": "52f686e984ba8e9b04a047a57416271cdb322cee57ee105dce58926a24b966cb",
+    "windows": 118,
+    "channel": "X121_DE_time"
+  },
+  {
+    "file": "130.mat",
+    "url": "https://engineering.case.edu/sites/default/files/130.mat",
+    "class": 3,
+    "load": 0,
+    "bytes": 2928192,
+    "sha256": "35a095307d0971477049b343a1b5981dde465a58fb7f233ad89b035068c1717d",
+    "windows": 119,
+    "channel": "X130_DE_time"
+  },
+  {
+    "file": "131.mat",
+    "url": "https://engineering.case.edu/sites/default/files/131.mat",
+    "class": 3,
+    "load": 1,
+    "bytes": 2938632,
+    "sha256": "7883f7b83beadc54b2f301767f9145ce07055707182fb0278fdf0a6bb53ce3cb",
+    "windows": 119,
+    "channel": "X131_DE_time"
+  },
+  {
+    "file": "132.mat",
+    "url": "https://engineering.case.edu/sites/default/files/132.mat",
+    "class": 3,
+    "load": 2,
+    "bytes": 2914248,
+    "sha256": "17a69ed5d2270b42532e678e35bbe2fa04a2cc413cf2bf9e88c7692de8662d18",
+    "windows": 118,
+    "channel": "X132_DE_time"
+  },
+  {
+    "file": "133.mat",
+    "url": "https://engineering.case.edu/sites/default/files/133.mat",
+    "class": 3,
+    "load": 3,
+    "bytes": 2942112,
+    "sha256": "53f076cb0d905cf46bffaee7736abce8224ffed777deed03c0c863d762a90c71",
+    "windows": 119,
+    "channel": "X133_DE_time"
+  },
+  {
+    "file": "169.mat",
+    "url": "https://engineering.case.edu/sites/default/files/169.mat",
+    "class": 4,
+    "load": 0,
+    "bytes": 2924712,
+    "sha256": "f5448673725c4ea2735fe7d3fe4b16ad82b217eac6b62c4bf351c4549b0a5229",
+    "windows": 118,
+    "channel": "X169_DE_time"
+  },
+  {
+    "file": "170.mat",
+    "url": "https://engineering.case.edu/sites/default/files/170.mat",
+    "class": 4,
+    "load": 1,
+    "bytes": 2924712,
+    "sha256": "bcb73a5208b67265468232a2e342f53719850901671d0ee28494f3af97621f46",
+    "windows": 118,
+    "channel": "X170_DE_time"
+  },
+  {
+    "file": "171.mat",
+    "url": "https://engineering.case.edu/sites/default/files/171.mat",
+    "class": 4,
+    "load": 2,
+    "bytes": 2924712,
+    "sha256": "63d0fdc1a68e64610ddfaf56a9c224d6137ab7b5c0d318eea1d542b9e5ffc029",
+    "windows": 118,
+    "channel": "X171_DE_time"
+  },
+  {
+    "file": "172.mat",
+    "url": "https://engineering.case.edu/sites/default/files/172.mat",
+    "class": 4,
+    "load": 3,
+    "bytes": 2921232,
+    "sha256": "f75170ceef70d5da475671de0d2e52a0acd9b3883ad422b6deaf2907d888ba24",
+    "windows": 118,
+    "channel": "X172_DE_time"
+  },
+  {
+    "file": "185.mat",
+    "url": "https://engineering.case.edu/sites/default/files/185.mat",
+    "class": 5,
+    "load": 0,
+    "bytes": 2924712,
+    "sha256": "5bea2c60f177215ba3ec4ae287faf745d7e14aed1a12efe9e37b27c27044bafc",
+    "windows": 118,
+    "channel": "X185_DE_time"
+  },
+  {
+    "file": "186.mat",
+    "url": "https://engineering.case.edu/sites/default/files/186.mat",
+    "class": 5,
+    "load": 1,
+    "bytes": 2931672,
+    "sha256": "1b3b6f3ad38e891feaa8026fe957b34f62f9082785089cc74f6878acdfe88ec5",
+    "windows": 119,
+    "channel": "X186_DE_time"
+  },
+  {
+    "file": "187.mat",
+    "url": "https://engineering.case.edu/sites/default/files/187.mat",
+    "class": 5,
+    "load": 2,
+    "bytes": 2928192,
+    "sha256": "0f1338cce89beb5c8d8e5e154579bc576354e7c7d1617ebd1759662c6f3100b2",
+    "windows": 119,
+    "channel": "X187_DE_time"
+  },
+  {
+    "file": "188.mat",
+    "url": "https://engineering.case.edu/sites/default/files/188.mat",
+    "class": 5,
+    "load": 3,
+    "bytes": 2931672,
+    "sha256": "1981614324d653c2522bea68fd4fd87e337495b117d12596db67abd1e10e7443",
+    "windows": 119,
+    "channel": "X188_DE_time"
+  },
+  {
+    "file": "197.mat",
+    "url": "https://engineering.case.edu/sites/default/files/197.mat",
+    "class": 6,
+    "load": 0,
+    "bytes": 2924712,
+    "sha256": "fa571b47cd942f9514a920b403fb7c053cd442bb2963a360a96d0f61432f03e9",
+    "windows": 118,
+    "channel": "X197_DE_time"
+  },
+  {
+    "file": "198.mat",
+    "url": "https://engineering.case.edu/sites/default/files/198.mat",
+    "class": 6,
+    "load": 1,
+    "bytes": 2931672,
+    "sha256": "dbd58e4585ca8f8332c708b15936987ec0990ca701359fd2483dae2719df5b49",
+    "windows": 119,
+    "channel": "X198_DE_time"
+  },
+  {
+    "file": "199.mat",
+    "url": "https://engineering.case.edu/sites/default/files/199.mat",
+    "class": 6,
+    "load": 2,
+    "bytes": 2924712,
+    "sha256": "ca4e6407fdb68845a6973da6028477911a62d018580063749fe956441be95cf2",
+    "windows": 118,
+    "channel": "X199_DE_time"
+  },
+  {
+    "file": "200.mat",
+    "url": "https://engineering.case.edu/sites/default/files/200.mat",
+    "class": 6,
+    "load": 3,
+    "bytes": 2928192,
+    "sha256": "2526483d2701220a700df8e6c9db0c527641b0887225907f4096610dd7120f4b",
+    "windows": 119,
+    "channel": "X200_DE_time"
+  },
+  {
+    "file": "209.mat",
+    "url": "https://engineering.case.edu/sites/default/files/209.mat",
+    "class": 7,
+    "load": 0,
+    "bytes": 2931672,
+    "sha256": "9f723d6d9d2eba714c6dc50f99321dffa73d8b1e4d3605675b2c2251511eff80",
+    "windows": 119,
+    "channel": "X209_DE_time"
+  },
+  {
+    "file": "210.mat",
+    "url": "https://engineering.case.edu/sites/default/files/210.mat",
+    "class": 7,
+    "load": 1,
+    "bytes": 2917752,
+    "sha256": "596692397e77e129a00f7b7a61c4c3ffd6c7a59979b89039e7f70a7431cce1c7",
+    "windows": 118,
+    "channel": "X210_DE_time"
+  },
+  {
+    "file": "211.mat",
+    "url": "https://engineering.case.edu/sites/default/files/211.mat",
+    "class": 7,
+    "load": 2,
+    "bytes": 2924712,
+    "sha256": "8296a02ee489c2d16cbd9fc278ca2e29b22475cec70ebe840558c78b6b743dc1",
+    "windows": 118,
+    "channel": "X211_DE_time"
+  },
+  {
+    "file": "212.mat",
+    "url": "https://engineering.case.edu/sites/default/files/212.mat",
+    "class": 7,
+    "load": 3,
+    "bytes": 2928192,
+    "sha256": "bfe13761f545a26b217db897a12d27e16fec74306aa86ade8dbdc8ebe587c253",
+    "windows": 119,
+    "channel": "X212_DE_time"
+  },
+  {
+    "file": "222.mat",
+    "url": "https://engineering.case.edu/sites/default/files/222.mat",
+    "class": 8,
+    "load": 0,
+    "bytes": 2928192,
+    "sha256": "fcc0ee740fa123b1f4683f555458891719efb2857afd9fdee63e8fde0ed14469",
+    "windows": 119,
+    "channel": "X222_DE_time"
+  },
+  {
+    "file": "223.mat",
+    "url": "https://engineering.case.edu/sites/default/files/223.mat",
+    "class": 8,
+    "load": 1,
+    "bytes": 2921232,
+    "sha256": "7287410fd2217e3b332c5ab4732a68963be046d7d17bd40efa41cabe6a0514e5",
+    "windows": 118,
+    "channel": "X223_DE_time"
+  },
+  {
+    "file": "224.mat",
+    "url": "https://engineering.case.edu/sites/default/files/224.mat",
+    "class": 8,
+    "load": 2,
+    "bytes": 2931672,
+    "download_recovery": "cache-busted retry after truncated responses",
+    "sha256": "8a16894c2ff4d6bcdb9f4c345c0d5f13737b3bd6d15015d6b566c86e7a3ee7b7",
+    "windows": 119,
+    "channel": "X224_DE_time"
+  },
+  {
+    "file": "225.mat",
+    "url": "https://engineering.case.edu/sites/default/files/225.mat",
+    "class": 8,
+    "load": 3,
+    "bytes": 2931672,
+    "sha256": "ece92fa141af03473fdfca80d00d9112472a20340224514e79979c6ddc97a6cf",
+    "windows": 119,
+    "channel": "X225_DE_time"
+  },
+  {
+    "file": "234.mat",
+    "url": "https://engineering.case.edu/sites/default/files/234.mat",
+    "class": 9,
+    "load": 0,
+    "bytes": 2938632,
+    "sha256": "ebcbdb96612e8085bbdbf81f0e5e8e8a8d1a693d1ec559c4894f7792771aa9b2",
+    "windows": 119,
+    "channel": "X234_DE_time"
+  },
+  {
+    "file": "235.mat",
+    "url": "https://engineering.case.edu/sites/default/files/235.mat",
+    "class": 9,
+    "load": 1,
+    "bytes": 2928192,
+    "sha256": "667e4bf1f213f92d10dca71d494ad002d8fd22bfd8004b31a4c71ccf0d764b66",
+    "windows": 119,
+    "channel": "X235_DE_time"
+  },
+  {
+    "file": "236.mat",
+    "url": "https://engineering.case.edu/sites/default/files/236.mat",
+    "class": 9,
+    "load": 2,
+    "bytes": 2935152,
+    "sha256": "c411d6d9826cba8073430555dc833e05fcbe4c38535f3eb7f03c525ea6797589",
+    "windows": 119,
+    "channel": "X236_DE_time"
+  },
+  {
+    "file": "237.mat",
+    "url": "https://engineering.case.edu/sites/default/files/237.mat",
+    "class": 9,
+    "load": 3,
+    "bytes": 2928192,
+    "sha256": "233d1edb2daa963658369119e389e30f02aca551dd7bb028ab33e7ba63edfd20",
+    "windows": 119,
+    "channel": "X237_DE_time"
+  },
+  {
+    "file": "144.mat",
+    "url": "https://engineering.case.edu/sites/default/files/144.mat",
+    "class": 3,
+    "load": 0,
+    "position": 3,
+    "sha256": "f1f51d8c3b66e90fcdd8de15be95c2d4d3e9bac018dbba57f3006e930eec6b22",
+    "windows": 119,
+    "channel": "X144_DE_time"
+  },
+  {
+    "file": "156.mat",
+    "url": "https://engineering.case.edu/sites/default/files/156.mat",
+    "class": 3,
+    "load": 0,
+    "position": 12,
+    "sha256": "d6ebef8850c114f136018381f6d3fa1c700073a784fffac72c0c8a3e21a227e3",
+    "windows": 119,
+    "channel": "X156_DE_time"
+  },
+  {
+    "file": "145.mat",
+    "url": "https://engineering.case.edu/sites/default/files/145.mat",
+    "class": 3,
+    "load": 1,
+    "position": 3,
+    "sha256": "2ea3b3e021ec0024a6b85573035e4ca76856180c875fed7740a2ee7216ad84a2",
+    "windows": 118,
+    "channel": "X145_DE_time"
+  },
+  {
+    "file": "158.mat",
+    "url": "https://engineering.case.edu/sites/default/files/158.mat",
+    "class": 3,
+    "load": 1,
+    "position": 12,
+    "sha256": "9ca1d5954e2ab970d3e8e87d069a1a468151f177071b4b7dc6f9ca1acfd0dfcd",
+    "windows": 119,
+    "channel": "X158_DE_time"
+  },
+  {
+    "file": "146.mat",
+    "url": "https://engineering.case.edu/sites/default/files/146.mat",
+    "class": 3,
+    "load": 2,
+    "position": 3,
+    "sha256": "1be984f637243ce8e0bf801a6a82b0b024abd6d0f71aa9d759330ccc898d7b7b",
+    "windows": 118,
+    "channel": "X146_DE_time"
+  },
+  {
+    "file": "159.mat",
+    "url": "https://engineering.case.edu/sites/default/files/159.mat",
+    "class": 3,
+    "load": 2,
+    "position": 12,
+    "sha256": "a0544e211cda781e06c70a29fbbc34ff871625dd9929917cfb5367b8bc59d236",
+    "windows": 119,
+    "channel": "X159_DE_time"
+  },
+  {
+    "file": "147.mat",
+    "url": "https://engineering.case.edu/sites/default/files/147.mat",
+    "class": 3,
+    "load": 3,
+    "position": 3,
+    "sha256": "cb8a4440866359a664200b5cf774c567accdbf12a56a4854d137a4638cfe43fb",
+    "windows": 119,
+    "channel": "X147_DE_time"
+  },
+  {
+    "file": "160.mat",
+    "url": "https://engineering.case.edu/sites/default/files/160.mat",
+    "class": 3,
+    "load": 3,
+    "position": 12,
+    "sha256": "e3385b0ba00274a35405205622b9513cbd0b2a3e62116d50adf477a1def0e8d2",
+    "windows": 119,
+    "channel": "X160_DE_time"
+  },
+  {
+    "file": "246.mat",
+    "url": "https://engineering.case.edu/sites/default/files/246.mat",
+    "class": 9,
+    "load": 0,
+    "position": 3,
+    "sha256": "9e02c5e5785f51cc9a60bf31ccb14e6869ff7d452e4aedefa325aa8a6d9da4e9",
+    "windows": 118,
+    "channel": "X246_DE_time"
+  },
+  {
+    "file": "258.mat",
+    "url": "https://engineering.case.edu/sites/default/files/258.mat",
+    "class": 9,
+    "load": 0,
+    "position": 12,
+    "sha256": "0b9c84acca45c3ee6ecbd697eb186a903293809625fda231a18da8c588e34383",
+    "windows": 118,
+    "channel": "X258_DE_time"
+  },
+  {
+    "file": "247.mat",
+    "url": "https://engineering.case.edu/sites/default/files/247.mat",
+    "class": 9,
+    "load": 1,
+    "position": 3,
+    "sha256": "83ed7f952bd0e1c412ca490e1757a36c4f91ffdef75ce359daaeec4a5b0466fa",
+    "windows": 119,
+    "channel": "X247_DE_time"
+  },
+  {
+    "file": "259.mat",
+    "url": "https://engineering.case.edu/sites/default/files/259.mat",
+    "class": 9,
+    "load": 1,
+    "position": 12,
+    "sha256": "7d9f99e3a85d10d9c9548d09a2990f5dd35dd8a634d2f71ac1192a03ffadf1f2",
+    "windows": 119,
+    "channel": "X259_DE_time"
+  },
+  {
+    "file": "248.mat",
+    "url": "https://engineering.case.edu/sites/default/files/248.mat",
+    "class": 9,
+    "load": 2,
+    "position": 3,
+    "sha256": "d3418e8f9884493548bdddb5406f84a4fd0e73ec153b8f3dfd4633525685ff10",
+    "windows": 119,
+    "channel": "X248_DE_time"
+  },
+  {
+    "file": "260.mat",
+    "url": "https://engineering.case.edu/sites/default/files/260.mat",
+    "class": 9,
+    "load": 2,
+    "position": 12,
+    "sha256": "75b92225df9bdc8053809d9732fec4a5eac27e770bb78f9796998f8b7f6a15df",
+    "windows": 119,
+    "channel": "X260_DE_time"
+  },
+  {
+    "file": "249.mat",
+    "url": "https://engineering.case.edu/sites/default/files/249.mat",
+    "class": 9,
+    "load": 3,
+    "position": 3,
+    "sha256": "2468c6faf7d93483ffba1f2a10b17820f024d5a34037256e7ee38dfde541e974",
+    "windows": 119,
+    "channel": "X249_DE_time"
+  },
+  {
+    "file": "261.mat",
+    "url": "https://engineering.case.edu/sites/default/files/261.mat",
+    "class": 9,
+    "load": 3,
+    "position": 12,
+    "sha256": "d89e31d7ba9f08e183e9acdea10f814a89837e38e6762a7dde4d871a976437a1",
+    "windows": 118,
+    "channel": "X261_DE_time"
+  }
+]

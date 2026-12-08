@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\caption{The 23 named query methods and the adaptations used in this study.}\label{tab:methods}
+\centering\small
+\begin{tabular}{p{3.2cm}p{6.0cm}p{6.5cm}}
+\toprule
+Method & Selection rule & Implementation boundary\\
+\midrule
+Random & Uniform selection without replacement. & Same candidate cap and model loop as all other rules.\\
+Entropy; Margin & Largest entropy; smallest probability gap. & Top-score batches; binary rankings are equivalent.\\
+QBC/JS & Disagreement among predicted distributions. & Seven bootstrap members, not Bayesian posterior samples.\\
+Cost-D & Bayes-risk disagreement under a fixed cost matrix. & APS false-positive/negative costs 10/500; unit error costs elsewhere.\\
+CoreSet & Farthest-first coverage of labelled and selected points. & Euclidean distance in standardized inputs.\\
+CoreMSE$^a$; CoreLog$^a$ & Expected squared- or log-score improvement. & Finite-committee BEMPS approximation; 128 references; gain-vector clustering.\\
+TypiClust & Typical points in clusters with few labels. & Standardized inputs; five neighbors; KMeans with one initialization.\\
+ProbCover & Largest uncovered neighborhood. & Purity-based radius on a fixed distance-quantile grid.\\
+MaxHerding & Greedy kernel coverage. & Normalized-input RBF implementation.\\
+DAL & Separate labelled from unlabelled examples. & Auxiliary LR; top-batch variant, without within-batch refitting.\\
+Density-weighted & Entropy times mean Gaussian similarity. & Generic density weighting with $\gamma=1/d$, exponent one.\\
+CAL & Local contrast in predicted probabilities. & Ten labelled neighbors in standardized input space.\\
+FALCUN & Uncertainty and prediction-space diversity. & $\gamma=10$; mean committee probabilities; logged constant-score fallback.\\
+McPAL & Expected benefit from local labelled support. & Generic-classifier kernel-frequency adapter; prior one, $m_{\max}=1$.\\
+BADGE & Diverse pseudo-label gradients. & LR only; actual gradients from the first fitted member, including intercept.\\
+BatchBALD$^b$ & Conditional information within a batch. & Seven bootstrap draws, 128 joint-label scenarios; information ceiling $\log 7$.\\
+ALCE & Diagnostic-cost embedding. & APS only; auxiliary SVR query models; unchanged RF/LR target predictor.\\
+UHerding$^c$ & Uncertainty-weighted kernel coverage. & Unit-normalized tabular features, adaptive RBF radius, temperature one.\\
+Margin--CoreSet & Equal ranks of margin uncertainty and distance. & Equation~\eqref{eq:combinations}; both components score every remaining candidate.\\
+Gain--Herding & Equal ranks of expected gain and weighted coverage. & Equation~\eqref{eq:combinations}; fixed gain within each batch.\\
+Gain--CoreSet & Equal ranks of expected gain and distance. & Equation~\eqref{eq:combinations}; distance updated after every selected point.\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize All methods support RF and LR except BADGE (LR only); ALCE is defined only for APS. Superscripts: $a$ finite-committee expected-score approximation; $b$ bootstrap Monte Carlo rather than a Bayesian neural-network posterior; $c$ tabular adaptation. The gain-only component control and full-pool reference are not additional named acquisition methods.
+\end{table*}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the accompanying manuscript."
+title: "Active Learning for Industrial Fault Diagnosis with Limited Labels and Rare Faults"
+type: software
+authors:
+  - family-names: Fazakis
+    given-names: Nikos
+  - family-names: Davrazos
+    given-names: Gregory
+  - family-names: Kotsiantis
+    given-names: Sotiris
+  - family-names: Dimakopoulos
+    given-names: Yiannis
+repository-code: "https://github.com/fazakis/active-learning-fault-diagnosis"
+date-released: 2026-12-08

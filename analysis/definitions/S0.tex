@@ -1,0 +1,14 @@
+\begin{table}[!htbp]
+\caption{Meaning of adapter superscripts in the checkpoint tables.}
+\label{tab:methods}
+\centering\small
+\begin{tabular}{p{0.08\linewidth}p{0.20\linewidth}p{0.63\linewidth}}
+\toprule
+Mark & Methods & Implementation used in this study \\
+\midrule
+$a$ & CoreMSE and CoreLog & Finite-committee score-gain approximations; no hypothetical model refits are performed. \\
+$b$ & BatchBALD & Seven bootstrap predictors and 128 joint-label scenarios, rather than Bayesian neural posterior sampling. \\
+$c$ & UHerding & Uncertainty-weighted kernel coverage on fixed tabular features, rather than the original learned representations. \\
+\bottomrule
+\end{tabular}
+\end{table}

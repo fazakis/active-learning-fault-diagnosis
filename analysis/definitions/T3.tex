@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\caption{Main findings for the six experimental questions.}\label{tab:findings}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{p{2.3cm}p{8.0cm}p{5.5cm}}
+\toprule
+Question & Main finding & Scope and supporting evidence\\
+\midrule
+Overall performance & FALCUN has the best mean rank: {rank_rf} with RF and {rank_lr} with LR. {significant} of {total} pairwise comparisons pass correction, all with RF. & Fifteen corpora. Tables~\ref{tab:ranks} and~\ref{tab:statistics}.\\[3pt]
+Label efficiency & On APS with RF, CoreSet and Gain--CoreSet reach the reference target in {target}/25 runs, with a median of {labels} labels. Random reaches it in {random_target}/25, with a median of {random_labels}. & Target: 90\% of the matched full-pool reference. Medians concern successful runs only. Section~\ref{sec:efficiency} and Figure~\ref{fig:curves}.\\[3pt]
+Faults and cost & On APS with RF, Margin--CoreSet raises final fault recall from {recall_r} to {recall_m} and lowers cost per 1,000 rows from {cost_r} to {cost_m} compared with Random. At 45 labels CoreSet led Random {old_discovery} in the original runs and {new_discovery} in the replication. & Cost uses the APS benchmark. Discovery example: APS/RF, 0.5\% faults, five initial labels, 25 runs per design. Table~\ref{tab:aps}, Figure~\ref{fig:discovery} and supplement Table S42.\\[3pt]
+Held-out conditions and imperfect data & On CWRU held-out loads, RF AULC is {shift_f} for FALCUN and {shift_r} for Random. On PMSM with RF, masking 20\% of feature cells lowers CoreSet AULC by {mask}. & Transfer and missing readings are separate tests. Held-out loads do not establish unseen-bearing performance. Tables~\ref{tab:shift} and~\ref{tab:robust}.\\[3pt]
+Fixed combinations & Margin--CoreSet ranks {rank_mc} and Gain--Herding {rank_gh} with RF. {components} RF component contrasts pass the post-hoc correction; neither passes the global correction. & Fifteen-corpus AULC comparisons. Table~\ref{tab:parents}.\\[3pt]
+Selection cost & On PMSM with LR, median selection time is {time_margin} s for Margin, {time_falcun} s for FALCUN, {time_uherding} s for UHerding and {time_batchbald} s for bootstrap BatchBALD. & Per complete trajectory, excluding target-model fitting and prediction. Two seeds on one node. Table~\ref{tab:timing}.\\
+\bottomrule
+\end{tabular}
+\end{table*}
